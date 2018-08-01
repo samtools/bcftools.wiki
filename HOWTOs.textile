@@ -1,5 +1,4 @@
-*NOTE:*
-This page is obsolete, the documentation has moved to <A href="http://samtools.github.io/bcftools/howtos/index.html">http://samtools.github.io/bcftools/howtos/index.html</A>. 
+*NOTE:* This page is obsolete, the documentation has moved to <A href="http://samtools.github.io/bcftools/howtos/index.html">http://samtools.github.io/bcftools/howtos/index.html</A>. 
 
 ***
 
